@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Display no HTML </title>
+    <style>
+        @import url(https://fonts.googleapis.com/css?family=Happy+Monkey|Lemon);
+
+        body {
+            font-family: "Happy Monkey";
+            line-height: 1.5;
+        }
+
+        section {
+            padding: 1em; 
+        }
+
+        header {
+            font-family: "Lemon"; 
+            margin-bottom: 1em; 
+        }
+
+        .block {
+            background: blanchedalmond;
+            div {
+                display: block;
+                border: 1px dashed chocolate; 
+            }
+        }
+
+        .inline-block {
+            background: mistyrose;
+            div {
+                display: inline-block; /* Torna os elementos <div> exibidos em linha, mas mantendo características de bloco */
+                border: 1px dashed firebrick;
+            }
+        }
+
+        .inline {
+            background: lemonchiffon; 
+            div {
+                display: inline; /* Torna os elementos <div> exibidos em linha, sem comportamento de bloco */
+                border: 1px dashed darkgreen;
+            }
+        }
+    </style>
+</head>
+<body>
+    <section class="block">
+        <header>Block</header>
+        <div>Bonbon liquorice tiramisu toffee macaroon.</div>
+        <div>Bonbon liquorice tiramisu toffee macaroon.</div>
+    <div>Bonbon liquorice tiramisu toffee macaroon.</div>
+    </section>
+
+    <section class="inline-block">
+        <header>Inline-block</header>
+        <div>Bonbon liquorice tiramisu toffee macaroon.</div>
+        <div>Bonbon liquorice tiramisu toffee macaroon.</div>
+        <div>Bonbon liquorice tiramisu toffee macaroon.</div>
+    </section>
+
+    <section class="inline">
+        <header>Inline</header>
+        <div>Bonbon liquorice tiramisu toffee macaroon.</div>
+        <div>Bonbon liquorice tiramisu toffee macaroon.</div>
+        <div>Bonbon liquorice tiramisu toffee macaroon.</div>
+    </section>
+</body>
+</html>

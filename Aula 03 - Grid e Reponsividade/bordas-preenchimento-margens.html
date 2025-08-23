@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Bordas, Preenchimentos e Margens </title>
+    <style>
+        /* Define a fonte padrão para o corpo da página */
+        body {
+        font-family: "Trebuchet MS", "Lucida Grande", "Lucida Sans Unicode",  "Lucida Sans", Tahoma, sans-serif; /* Usa uma hierarquia de fontes. Se a primeira não estiver disponível, a próxima será usada, terminando com uma fonte genérica sans-serif. */
+        }
+
+        /* Estilização do elemento <section> */
+        section {
+            width: 600px; /* Define uma largura fixa de 600px */
+            border: 20px solid grey; /* Adiciona uma borda cinza de 50px em torno da seção */
+            padding: 50px; /* Adiciona um espaçamento interno de 50px */
+            background-color: #bbbbaa; /* Define um fundo em um tom de bege/cinza */
+            color: darkBlue; /* Define a cor do texto como azul escuro */
+            box-sizing: border-box; /* Faz com que largura e altura incluam bordas e padding */
+        }
+
+        /* Estilização do elemento <article> */
+        article {
+            border: 5px solid blue; /* Adiciona uma borda azul de 5px em torno do artigo */
+            margin: 30px; /* Adiciona um espaçamento externo de 30px ao redor do artigo */
+            height: 75%; /* Define a altura como 75% do elemento pai (a seção) */
+            width: 50%; /* Define a largura como 50% do elemento pai */
+            background-color: #0088dd; /* Define um fundo azul */
+        }
+    </style>
+</head>
+<body>
+    <h1>Bordas, Preenchimentos e Margens</h1>
+
+    <section>
+        <p>A tag section envolve este parágrafo de texto e os 3 parágrafos abaixo dele.</p>
+        <p>A propriedade CSS border define uma borda visível ao redor de um elemento HTML. O valor da borda desta seção é 5px, e sua cor é cinza sólido.</p>
+        <p>A propriedade CSS padding define um preenchimento (espaço) dentro da borda. O valor do preenchimento desta seção é 10px. Não há valor de margem para esta caixa.</p>
+        <p>Os valores de margem, borda e preenchimento podem ser definidos para o topo, a direita, a base e a esquerda da caixa. Eles podem ser definidos como valores separados ou todos iguais. Por exemplo, margin: 4px 2px 5px 2px define as margens em todos os 4 lados (superior, direito, inferior e esquerdo, respectivamente), enquanto margin: 4px define a margem de 4px para todos os lados.</p>
+    </section>
+  
+    <article>
+        <p>A propriedade CSS margin define uma margem (espaço) fora da borda. O valor da borda desta caixa é 5px e a cor é azul sólido. O valor da margem é 30px.</p>
+    </article>
+</body>
+</html>

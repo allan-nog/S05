@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Introdução HTML, CSS e JS </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1> HTML, CSS e JavaScript </h1>
+        <p> Exercícios práticos intercalados com explicações de conceitos. </p>
+    </header>
+
+    <!-- Tópico 1 -->
+    <section>
+        <h2> 1. Declarações </h2>
+        <p> Uma declaração é uma instrução que o JavaScript executa. Exemplo: <code>let x = 5;</code><p>
+        <pre>let mensagem = "Olá, Mundo!";
+        document.getElementById("saida").innerHTML = mensagem;</pre>
+        <div class="exercise">
+            <p><strong>Exercício:</strong> Crie uma declaração que mostre seu nome e idade. </p>
+            <button onclick="exec1()"> Executar Exercício </button>
+            <div id="resultado1" class="resultado"></div>
+        </div>
+    </section>
+
+    <!-- Tópico 2 -->
+    <section>
+        <h2>2. Comentários</h2>
+        <p>Comentários explicam o código e não são executados. Use <code>//</code> para uma linha e <code>/* */</code> para múltiplas linhas.</p>
+        <pre>
+    // Este é um comentário
+    /* Este é um
+    comentário de várias linhas */
+        </pre>
+        <div class="exercise">
+            <p><strong>Exercício:</strong> Mostre uma frase no HTML e inclua um comentário no código.</p>
+            <button onclick="exec2()">Executar Exercício</button>
+            <div id="resultado2" class="resultado"></div>
+        </div>
+    </section>
+
+    <!-- Tópico 3 -->
+    <section>
+        <h2>3. Variáveis</h2>
+        <p>Variáveis armazenam dados. Use <code>let</code>, <code>const</code> ou <code>var</code>.</p>
+        <pre>
+    let nome = "Ana";
+    let idade = 30;
+        </pre>
+        <div class="exercise">
+            <p><strong>Exercício:</strong> Declare duas variáveis e exiba seus valores.</p>
+            <button onclick="exec3()">Executar Exercício</button>
+            <div id="resultado3" class="resultado"></div>
+        </div>
+    </section>
+
+    <!-- Tópico 4 -->
+    <section>
+        <h2>4. Tipos de Dados</h2>
+        <p>Tipos básicos: string, number, boolean, array, object.</p>
+        <pre>
+    let texto = "Olá";
+    let numero = 42;
+    let logico = true;
+    let lista = [1,2,3];
+    let objeto = {nome:"Ana", idade:30};
+        </pre>
+        <div class="exercise">
+            <p><strong>Exercício:</strong> Declare um de cada tipo de dado e mostre-os.</p>
+            <button onclick="exec4()">Executar Exercício</button>
+            <div id="resultado4" class="resultado"></div>
+        </div>
+    </section>
+
+    <!-- Tópico 5 -->
+    <section>
+        <h2>5. If Else</h2>
+        <p>Executa um bloco se a condição for verdadeira, outro se for falsa.</p>
+        <pre>
+    if (condicao) {
+        // verdadeiro
+    } else {
+        // falso
+    }
+        </pre>
+        <div class="exercise">
+            <p><strong>Exercício:</strong> Pergunte a idade e mostre se é maior ou menor de idade.</p>
+            <button onclick="exec5()">Executar Exercício</button>
+            <div id="resultado5" class="resultado"></div>
+        </div>
+    </section>
+
+    <!-- Tópico 6 -->
+    <section>
+        <h2>6. Loop For</h2>
+        <p>Repete um bloco de código por um número definido de vezes.</p>
+        <pre>
+    for (let i=0; i<5; i++) {
+        // código
+    }
+        </pre>
+        <div class="exercise">
+            <p><strong>Exercício:</strong> Mostre os números de 1 a 5.</p>
+            <button onclick="exec6()">Executar Exercício</button>
+            <div id="resultado6" class="resultado"></div>
+        </div>
+    </section>
+
+    <!-- Tópico 7 -->
+    <section>
+        <h2>7. Loop While</h2>
+        <p>Repete enquanto a condição for verdadeira.</p>
+        <pre>
+    while (condicao) {
+        // código
+    }
+        </pre>
+        <div class="exercise">
+            <p><strong>Exercício:</strong> Mostre os números de 1 a 5 usando while.</p>
+            <button onclick="exec7()">Executar Exercício</button>
+            <div id="resultado7" class="resultado"></div>
+        </div>
+    </section>
+
+    <!-- Tópico 8 -->
+    <section>
+        <h2>8. Operadores Aritméticos</h2>
+        <p>Realizam cálculos: + - * / % **.</p>
+        <pre>
+    let soma = 2 + 3;
+    let potencia = 2 ** 3;
+        </pre>
+        <div class="exercise">
+            <p><strong>Exercício:</strong> Peça dois números e mostre soma, subtração, multiplicação e divisão.</p>
+            <button onclick="exec8()">Executar Exercício</button>
+            <div id="resultado8" class="resultado"></div>
+        </div>
+    </section>
+
+    <!-- Tópico 9 -->
+    <section>
+        <h2>9. Operadores de Atribuição e Incremento</h2>
+        <p>Atribuem valores e incrementam variáveis: = += -= ++ --.</p>
+        <pre>
+    let x = 5;
+    x += 3; // 8
+        </pre>
+        <div class="exercise">
+            <p><strong>Exercício:</strong> Comece com 10, incremente e decremente, mostrando o valor a cada passo.</p>
+            <button onclick="exec9()">Executar Exercício</button>
+            <div id="resultado9" class="resultado"></div>
+        </div>
+    </section>
+
+    <!-- Tópico 10 -->
+    <section>
+        <h2>10. Operadores de Comparação</h2>
+        <p>Comparam valores: ==, ===, !=, !==, &lt;, &gt;.</p>
+        <pre>
+    5 == "5" // true
+    5 === "5" // false
+        </pre>
+        <div class="exercise">
+            <p><strong>Exercício:</strong> Compare dois valores e mostre os resultados.</p>
+            <button onclick="exec10()">Executar Exercício</button>
+            <div id="resultado10" class="resultado"></div>
+        </div>
+    </section>
+
+    <!-- Tópico 11 -->
+    <section>
+        <h2>11. Functions</h2>
+        <p>Funções agrupam código reutilizável.</p>
+        <pre>
+    function saudacao(nome) {
+        return "Olá " + nome;
+    }
+        </pre>
+        <div class="exercise">
+            <p><strong>Exercício:</strong> Crie uma função que receba um nome e retorne uma saudação.</p>
+            <button onclick="exec11()">Executar Exercício</button>
+            <div id="resultado11" class="resultado"></div>
+        </div>
+    </section>
+
+    <!-- Tópico 12 -->
+    <section>
+        <h2>12. Objects</h2>
+        <p>Objetos armazenam dados em pares chave-valor.</p>
+        <pre>
+    let pessoa = {nome:"Ana", idade:30};
+        </pre>
+        <div class="exercise">
+            <p><strong>Exercício:</strong> Crie um objeto representando um carro e mostre suas propriedades.</p>
+            <button onclick="exec12()">Executar Exercício</button>
+            <div id="resultado12" class="resultado"></div>
+        </div>
+    </section>
+
+    <!-- Tópico 13 -->
+    <section>
+        <h2>13. Eventos</h2>
+        <p>Eventos reagem a ações do usuário, como cliques e teclas.</p>
+        <pre>
+    elemento.addEventListener("click", funcao);
+        </pre>
+        <div class="exercise">
+            <p><strong>Exercício:</strong> Mostre uma mensagem quando o botão for clicado.</p>
+            <button id="eventoBtn">Clique aqui</button>
+            <div id="resultado13" class="resultado"></div>
+        </div>
+    </section>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

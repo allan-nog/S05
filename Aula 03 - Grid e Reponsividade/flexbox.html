@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Flexbox </title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Estilização geral do corpo da página */
+        body {
+            font-family: Arial, sans-serif;
+            display: flex; /* Aplica Flexbox ao body */
+            flex-direction: column; /* Alinha os elementos internos em coluna */
+            align-items: center; /* Centraliza os itens horizontalmente */
+            justify-content: center; /* Centraliza os itens verticalmente */
+            height: 100vh; /* Faz com que o body ocupe 100% da altura da tela */
+            background-color: #f4f4f4; /* Cor de fundo */
+        }
+
+        /* Container principal dos itens flexíveis */
+        .container {
+            display: flex; /* Ativa o Flexbox no container */
+            flex-wrap: wrap; /* Permite que os itens quebrem linha caso não caibam */
+            justify-content: space-between; /* Distribui os itens com espaçamento entre eles */
+            align-items: center; /* Alinha os itens verticalmente no centro */
+            width: 90%; /* Define a largura do container como 90% da tela */
+            max-width: 1000px; /* Limita o container a 1000px de largura */
+            background: white; /* Fundo branco */
+            padding: 20px; /* Espaçamento interno */
+            border-radius: 10px; /* Cantos arredondados */
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* Sombra para efeito visual */
+        }
+
+        /* Estilização dos itens dentro do container */
+        .item {
+            display: flex; /* Ativa Flexbox dentro de cada item */
+            align-items: center; /* Centraliza o conteúdo verticalmente */
+            justify-content: center; /* Centraliza o conteúdo horizontalmente */
+            width: 30%; /* Define a largura inicial como 30% do container */
+            height: 100px; /* Altura fixa de 100px */
+            background: lightblue; /* Cor de fundo */
+            color: #333; /* Cor do texto */
+            font-size: 1.2rem; /* Tamanho do texto */
+            font-weight: bold; /* Texto em negrito */
+            border-radius: 5px; /* Cantos arredondados */
+            margin: 5px; /* Espaçamento entre os itens */
+            flex-grow: 1; /* Permite que os itens cresçam proporcionalmente */
+        }
+
+        /* Define a ordem dos itens dentro do Flexbox */
+        .item:nth-child(2) {
+            order: -1; /* Move o segundo item para o início */
+        }
+
+        /* Estilos responsivos para telas menores que 768px */
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column; /* Muda o layout para coluna em telas menores */
+            }
+
+            .item {
+                width: 100%; /* Os itens passam a ocupar toda a largura disponível */
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="item">Item 1</div>
+        <div class="item">Item 2</div>
+        <div class="item">Item 3</div>
+    </div>
+</body>
+</html>
